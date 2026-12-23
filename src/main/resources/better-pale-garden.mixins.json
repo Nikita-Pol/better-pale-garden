@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "net.nikibropol.betterpalegarden.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  },
+  "client": [
+    "AtmosphericFogEnvironmentMixin",
+    "CubeMapTextureMixin",
+    "EnvironmentAttributeSystemMixin",
+    "FogRendererMixin",
+    "ShaderManagerMixin",
+    "SkyRendererMixin",
+    "SodiumShaderMixin"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "text.autoconfig.better-pale-garden.title": "Better Pale Garden",
+  "text.autoconfig.better-pale-garden.category.pale_garden": "Pale Garden",
+  "text.autoconfig.better-pale-garden.option.paleGarden.modPanorama": "Pale Garden Menu Panorama",
+  "text.autoconfig.better-pale-garden.option.paleGarden.customGrassColor": "Custom Grass Color on Pale Moss",
+  "text.autoconfig.better-pale-garden.option.paleGarden.customPaleGarden": "Custom Pale Garden Atmosphere",
+  "text.autoconfig.better-pale-garden.option.paleGarden.radius": "Scan Radius",
+  "text.autoconfig.better-pale-garden.option.paleGarden.radius.@Tooltip": "How far around the player (in blocks) pale blocks are counted",
+  "text.autoconfig.better-pale-garden.option.paleGarden.scanDown": "Scan Below",
+  "text.autoconfig.better-pale-garden.option.paleGarden.scanDown.@Tooltip": "How many blocks below the player are checked",
+  "text.autoconfig.better-pale-garden.option.paleGarden.scanUp": "Scan Above",
+  "text.autoconfig.better-pale-garden.option.paleGarden.scanUp.@Tooltip": "How many blocks above the player are checked",
+  "text.autoconfig.better-pale-garden.option.paleGarden.blocksForFullEffect": "Need Pale Blocks for Full Effect",
+  "text.autoconfig.better-pale-garden.option.paleGarden.fogDistance": "Pale Fog Distance",
+  "text.autoconfig.better-pale-garden.option.paleGarden.nightFogDistance": "Pale Fog Distance at Night",
+  "text.autoconfig.better-pale-garden.option.paleGarden.nightGreyMode": "Grey World at Night"
+}

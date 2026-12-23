@@ -1,0 +1,44 @@
+{
+	"schemaVersion": 1,
+	"id": "better-pale-garden",
+	"version": "${version}",
+	"name": "Better Pale Garden",
+	"description": "Makes the Pale Garden foggier, greyer and gloomier. Also makes Pale Blocks more usable outside the Pale Garden Biome.",
+	"authors": [
+		"NikiBroPol"
+	],
+	"contact": {
+		"homepage": "https://www.youtube.com/@NikiBroPol",
+		"sources": ""
+	},
+	"license": "MIT-License",
+	"icon": "assets/better-pale-garden/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"net.nikibropol.betterpalegarden.BetterPaleGardenClient"
+		],
+		"fabric-datagen": [
+			"net.nikibropol.betterpalegarden.BetterPaleGardenDataGenerator"
+		],
+		"modmenu": [
+			"net.nikibropol.betterpalegarden.config.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"better-pale-garden.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*",
+		"cloth-config": ">=26.2.171"
+	},
+	"breaks": {
+		"sodium": "<0.9.1"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
