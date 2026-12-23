@@ -103,7 +103,7 @@ public class PaleFogClient {
         }
 
         ClockManager clocks = connection.clockManager();
-        long ticks = clocks.getTotalTicks(cachedClock);
+        long ticks = clocks.getInstance(cachedClock).totalTicks();
 
         return nightFactor(ticks);
     }

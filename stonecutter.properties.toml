@@ -5,12 +5,12 @@ mod.group = "net.nikibropol.betterpalegarden"
 mod.version = "1.0.0"
 
 deps.fabric_loader = "0.19.5"
-loomx.loom_version = "1.17-SNAPSHOT"
+loomx.loom_version = "1.20-SNAPSHOT"
 
-["26.2"]
-mod.mc_compat = "~26.2"
-mod.mc_releases = ["26.2"]
+["26.3"]
+mod.mc_compat = "~26.3"
+mod.mc_releases = ["26.3"]
 
-deps.fabric_api = "0.159.0+26.2"
-deps.cloth_config = "26.2.171"
-deps.modmenu = "20.0.5"
+deps.fabric_api = "0.170.0+26.3"
+deps.cloth_config = "26.3.172"
+deps.modmenu = "21.0.3"
