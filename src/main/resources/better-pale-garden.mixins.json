@@ -11,10 +11,9 @@
   },
   "client": [
     "AtmosphericFogEnvironmentMixin",
-    "CubeMapTextureMixin",
+    "CubemapTextureProviderMixin",
     "EnvironmentAttributeSystemMixin",
     "FogRendererMixin",
-    "ShaderManagerMixin",
     "SkyRendererMixin",
     "SodiumShaderMixin"
   ]
