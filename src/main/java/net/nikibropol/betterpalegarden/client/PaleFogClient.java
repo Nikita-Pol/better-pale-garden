@@ -9,7 +9,6 @@ import net.minecraft.client.multiplayer.ClientPacketListener;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.util.Mth;
 import net.minecraft.world.clock.ClockManager;
 import net.minecraft.world.clock.WorldClock;
 import net.minecraft.world.clock.WorldClocks;
@@ -36,7 +35,7 @@ public class PaleFogClient {
                     target = 0f;
                 } else {
                     BlockPos pos = client.player.blockPosition();
-                    float treeTarget = Mth.clamp(count(level, pos) / (float) config.blocksForFullEffect, 0f, 1f);
+                    float treeTarget = Math.clamp(count(level, pos) / (float) config.blocksForFullEffect, 0f, 1f);
                     float biomeTarget = level.getBiome(pos).is(Biomes.PALE_GARDEN) ? 1f : 0f;
                     target = Math.max(treeTarget, biomeTarget);
                 }

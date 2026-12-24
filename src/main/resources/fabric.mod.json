@@ -30,10 +30,10 @@
 	],
 	"depends": {
 		"fabricloader": ">=0.19.5",
-		"minecraft": "~26.3",
+		"minecraft": "~26.4",
 		"java": ">=25",
 		"fabric-api": "*",
-		"cloth-config": ">=26.3.172"
+		"cloth-config": ">=26.4.173"
 	},
 	"breaks": {
 		"sodium": "<0.9.4"

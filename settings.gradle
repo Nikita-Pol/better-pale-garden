@@ -13,8 +13,8 @@ plugins {
 
 stonecutter {
 	shared {
-		versions "26.3"
-		vcsVersion = "26.3"
+		versions "26.4.1"
+		vcsVersion = "26.4.1"
 	}
 	create(rootProject)
 }
